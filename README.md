@@ -1,4 +1,4 @@
-\# Hi, I'm Tasnuba Tarannum Taha 👋
+# Hi, I'm Tasnuba Tarannum Taha 👋
 
 
 
@@ -14,29 +14,15 @@ Right now, I'm exploring Python, web development, and a bit of machine learning.
 
 
 
-\## What I'm learning
+## What I'm learning
 
-\- Python for programming basics and projects
+- Python for programming basics and projects
 
-\- HTML \& CSS for simple web pages
+- HTML \& CSS for simple web pages
 
-\- C++ for problem solving practice
+- C++ for problem solving practice
 
-\- Basic machine learning concepts
-
-
-
----
-
-
-
-\## What I’ve done so far
-
-\- Built a simple calculator using Python
-
-\- Practiced basic web pages with HTML \& CSS
-
-\- Tried a few beginner ML concepts
+- Basic machine learning concepts
 
 
 
@@ -44,13 +30,12 @@ Right now, I'm exploring Python, web development, and a bit of machine learning.
 
 
 
-\## What I’m working on now
+## What I’ve done so far
 
-\- Getting better at writing clean code
+- Built a simple calculator using Python
 
-\- Building more small projects for practice
+- Practiced basic web pages with HTML \& CSS
 
-\- Understanding how real-world projects are structured
 
 
 
@@ -58,7 +43,21 @@ Right now, I'm exploring Python, web development, and a bit of machine learning.
 
 
 
-\## Goals
+## What I’m working on now
+
+- Getting better at writing clean code
+
+- Building more small projects for practice
+
+- Understanding how real-world projects are structured
+
+
+
+---
+
+
+
+## Goals
 
 I want to become confident in software development and eventually work on real projects that solve actual problems.
 
@@ -68,7 +67,7 @@ I want to become confident in software development and eventually work on real p
 
 
 
-\## GitHub
+## GitHub
 
 You’ll find my learning projects here as I keep building them.
 
